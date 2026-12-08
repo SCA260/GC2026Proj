@@ -37,3 +37,15 @@ Ajouter des objets interactibles: grappin etc...
 <img width="712" height="427" alt="Capture d’écran 2026-12-08 154631" src="https://github.com/user-attachments/assets/211abf93-a00a-43f2-9272-53d79bd7ce80" />
 
 <img width="539" height="369" alt="Capture d’écran 2026-12-08 154654" src="https://github.com/user-attachments/assets/52411dec-cf67-420a-a3a2-c2d7558227f3" />
+
+Equiper le grappin:
+
+https://github.com/user-attachments/assets/ecf682ec-3f5c-48ae-bdef-f3e91cb38e27
+
+Tirer avec le grappin:
+
+https://github.com/user-attachments/assets/729952f6-c39c-43c8-9c35-13156a5f8d3d
+
+
+
+
