@@ -27,8 +27,13 @@ Lancer d'objet:
 https://github.com/user-attachments/assets/0c84e798-fc66-4885-b53c-84f7fc0faf5f
 
 suppression d'un item:
+
 https://github.com/user-attachments/assets/df0c00da-269d-4753-b47c-2ca1f9f55942
 
-Ajouter des objets interactibles: marteau, grappin etc...
+Ajouter des objets interactibles: grappin etc...
 
+à l'aide de Claude MCP sur Blender et Unreal engine, j'ai pu integrer un grappin:
 
+<img width="712" height="427" alt="Capture d’écran 2026-12-08 154631" src="https://github.com/user-attachments/assets/211abf93-a00a-43f2-9272-53d79bd7ce80" />
+
+<img width="539" height="369" alt="Capture d’écran 2026-12-08 154654" src="https://github.com/user-attachments/assets/52411dec-cf67-420a-a3a2-c2d7558227f3" />
