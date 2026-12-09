@@ -46,6 +46,10 @@ Tirer avec le grappin:
 
 https://github.com/user-attachments/assets/729952f6-c39c-43c8-9c35-13156a5f8d3d
 
+Se déplacer avec:
+
+https://github.com/user-attachments/assets/33e75af0-4cb1-42fc-a800-4330ffef35a7
+
 
 
 
